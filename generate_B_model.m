@@ -90,3 +90,10 @@ function generate_B_model(filepath, cfg)
         % Outer Box Boundary
         mi_selectsegment(0, H_box);     mi_selectsegment(0, -H_box/2);
         mi_selectsegment(-W_box/2, 0);  mi_selectsegment(W_box/2, 0);
+        mi_setsegmentprop('A_zero', 0.5, 0, 0, 0);
+        mi_clearselected();
+    end
+
+    mi_saveas(filepath);
+    mi_close();
+end
